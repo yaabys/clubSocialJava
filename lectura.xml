@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<club>
+    <clientesBronze>
+        <clienteBronze>
+            <idCliente>101</idCliente>
+            <nombre>Miguel</nombre>
+            <apellidos>González</apellidos>
+            <fechaNacimiento>1992-07-20</fechaNacimiento>
+            <puntos>120</puntos>
+            <idPadrino>301</idPadrino>
+        </clienteBronze>
+        <clienteBronze>
+            <idCliente>102</idCliente>
+            <nombre>Andrea</nombre>
+            <apellidos>Rodríguez</apellidos>
+            <fechaNacimiento>1988-04-15</fechaNacimiento>
+            <puntos>180</puntos>
+            <idPadrino>301</idPadrino>
+        </clienteBronze>
+    </clientesBronze>
+    <clientesSilver>
+        <clienteSilver>
+            <idCliente>201</idCliente>
+            <nombre>Javier</nombre>
+            <apellidos>López</apellidos>
+            <fechaNacimiento>1983-11-25</fechaNacimiento>
+            <puntos>250</puntos>
+            <aniosSocio>2</aniosSocio>
+        </clienteSilver>
+    </clientesSilver>
+    <clientesGold>
+        <clienteGold>
+            <idCliente>301</idCliente>
+            <nombre>Ana</nombre>
+            <apellidos>Navarro</apellidos>
+            <fechaNacimiento>1979-09-10</fechaNacimiento>
+            <puntos>400</puntos>
+            <apadrinados>101,102</apadrinados>
+        </clienteGold>
+    </clientesGold>
+</club>
